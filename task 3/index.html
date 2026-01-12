@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>task 3</title>
+    <style>
+        #btn{
+            width: 200px;
+            height: 30px;
+            border: 3px solid black;
+            border-radius: 25px;
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+            box-shadow: 5px 5px 5px black;
+        }
+        #btn:hover{
+            animation: blink 2s infinite;
+        }
+        @keyframes blink{
+            0% {
+                    background-color: rgb(255, 0, 0);  
+                    box-shadow:5px 5px 20px rgb(255, 0, 0);
+                }
+                33% {
+                    background-color: rgb(0, 255, 0);
+                    box-shadow:5px 5px 20px rgb(0, 255, 0);
+
+                }
+                66% {
+                    background-color: rgb(0, 0, 255);
+                    box-shadow:5px 5px 20px rgb(0, 0, 255);
+
+                }
+                100% {
+                    background-color: rgb(255, 0, 0);
+                    box-shadow:5px 5px 20px rgb(255, 0, 0);
+
+                }
+        }
+    </style>
+</head>
+<body>
+    <button id="btn">Hover to blink</button>
+</body>
+<footer>
+    <br>
+    <a href="../index.html">back</a>
+</footer>
+</html>

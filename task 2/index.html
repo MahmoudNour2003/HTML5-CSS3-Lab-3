@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 2</title>
+    <style>
+        #name{
+            width: 200px;
+            height: 30px;
+            border: 1px solid black;
+        }
+        input:invalid{
+            border: 1px solid red;
+
+        }
+        input:valid{
+            border: 1px solid green;
+
+        }
+
+        .error{
+            color: red;
+            font-size: 20px;
+            display: none;
+        }
+        #name:invalid ~ .NameError{
+            display: block;
+        }
+        #email:invalid ~ .EmailError{
+            display: block;
+        }
+        #email{
+            width: 200px;
+            height: 30px;
+            border: 1px solid black;
+        }
+        #btn{
+            width: 100px;
+            height: 30px;
+            border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <input type="name" id="name" placeholder="name" pattern="[a-zA-Z]{3,}" required >
+    <p class="NameError error">Name must be at least 3 letters</p>
+    <br>
+    <input type="email" placeholder="email" id="email" pattern="[a-zA-Z0-9._%+-]{3,}@[a-zA-Z]{3}.[a-zA-Z]{2,}" required>
+    <p class="EmailError error">Please enter a valid email</p>
+    <br>
+    <button id="btn">send</button>
+</body>
+<footer>
+    <a href="../index.html">back</a>
+</footer>
+</html>
